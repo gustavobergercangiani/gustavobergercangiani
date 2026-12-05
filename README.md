@@ -1,27 +1,28 @@
 
 # Hi, I'm Gustavo Berger Cangiani
 
-Systems Analysis and Development Student | Aspiring SOC Analyst
+Cybersecurity | Blue Team | Security Operations | Python
 
 ## About Me
 
 I'm a Systems Analysis and Development student from Brazil,
-currently focusing on cybersecurity and Blue Team operations.
+with a focus on cybersecurity, Blue Team and security operations.
 
-I'm particularly interested in security monitoring, log analysis,
-network security, threat detection and Threat Intelligence.
+My main interests are threat detection, log analysis,
+network security and security automation.
 
-I use this GitHub profile to document my learning journey
-and share hands-on projects as I develop my technical skills.
+This profile showcases my practical projects,
+technical studies and cybersecurity labs.
 
 ## Areas of Interest
 
-- Security Operations Center (SOC)
-- Blue Team
+- Security Operations (SOC)
+- Blue Team Operations
 - Threat Intelligence
+- Detection Engineering
 - Log Analysis and Event Correlation
 - Network Security
-- Incident Detection and Response
+- Incident Response
 - Security Automation
 
 ## Technologies and Tools
@@ -32,36 +33,32 @@ and share hands-on projects as I develop my technical skills.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 
-## Currently Studying
-
-- Cybersecurity and network security
-- SOC analysis and security monitoring
-- Python for security automation
-- SIEM and log analysis
-- MITRE ATT&CK Framework
-
-
-## Projects
+## Featured Projects
 
 ### [LogSentinel](https://github.com/gustavobergercangiani/logsentinel)
 
-A Python-based SSH log analyzer for detecting suspected brute-force attacks.
+[![CI](https://github.com/gustavobergercangiani/logsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavobergercangiani/logsentinel/actions/workflows/ci.yml)
 
-- Log parsing with regular expressions
+A Python-based SSH log analyzer with brute-force detection
+and Threat Intelligence enrichment.
+
+- Regular expression-based log parsing
 - Sliding window detection algorithm
-- Threat Intelligence enrichment with AbuseIPDB
-- Automated JSON and CSV reporting
+- AbuseIPDB API integration
+- JSON and CSV incident reporting
 - Secure API credential management
 - 18 automated tests passed
-- Real API integration successfully tested
+- Continuous Integration with GitHub Actions
+- Bilingual documentation (English and Portuguese)
 
-Built as a hands-on cybersecurity project focused on Blue Team and SOC operations.
+**Stack:** Python, Regex, REST API, JSON, CSV, GitHub Actions.
 
+## Professional Goals
 
-## Career Goals
+Seeking internship opportunities in Cybersecurity,
+Information Security and Security Operations,
+with a particular interest in Blue Team and threat detection.
 
-I'm currently building my cybersecurity portfolio and looking
-for internship opportunities in Information Security,
-Cybersecurity and SOC operations.
