@@ -42,15 +42,23 @@ and share hands-on projects as I develop my technical skills.
 - SIEM and log analysis
 - MITRE ATT&CK Framework
 
+
 ## Projects
 
-### LogSentinel — In Development
+### [LogSentinel](https://github.com/gustavobergercangiani/logsentinel)
 
-A Python-based SSH log analyzer designed to detect suspected
-brute-force attacks using a sliding window algorithm.
+A Python-based SSH log analyzer for detecting suspected brute-force attacks.
 
-Features include log parsing with regular expressions,
-AbuseIPDB integration, JSON/CSV reporting and automated tests.
+- Log parsing with regular expressions
+- Sliding window detection algorithm
+- Threat Intelligence enrichment with AbuseIPDB
+- Automated JSON and CSV reporting
+- Secure API credential management
+- 18 automated tests passed
+- Real API integration successfully tested
+
+Built as a hands-on cybersecurity project focused on Blue Team and SOC operations.
+
 
 ## Career Goals
 
